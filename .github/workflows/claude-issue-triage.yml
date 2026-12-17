@@ -45,6 +45,7 @@ jobs:
                - **Causa probable**: con archivos y funciones concretas (ej. `game.js` → `tryRotate`).
                - **Plan de solución sugerido**: pasos concretos para implementarla.
                - **Información faltante**: preguntas al autor, si aplica.
+               Formato: el comentario debe estar en Markdown compatible con GitHub (GFM): encabezados/negritas, listas, `código` inline, bloques de código con lenguaje (```js) y tablas o checklists (`- [ ]`) si ayudan. Sin otro HTML que el marcador `<!-- claude-triage -->`.
                Sé conciso. No modifiques código ni abras PRs.
           claude_args: |
             --allowed-tools "Bash(gh issue view:*),Bash(gh issue edit:*),Bash(gh issue comment:*),Bash(gh label list:*),Read,Grep,Glob"
